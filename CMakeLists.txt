@@ -1,6 +1,8 @@
 #
 # Mbed CE Hello World Project
 #
+set(MBED_TARGET LPC1768)
+set(MBED_TOOLCHAIN GCC_ARM)
 cmake_minimum_required(VERSION 3.19)
 cmake_policy(VERSION 3.19...3.22)
 
